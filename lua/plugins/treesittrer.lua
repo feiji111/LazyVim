@@ -1,4 +1,5 @@
 return {
+  "nvim-treesitter/nvim-treesitter",
   opts = {
     -- LazyVim config for treesitter
     indent = { enable = true }, ---@type lazyvim.TSFeat
